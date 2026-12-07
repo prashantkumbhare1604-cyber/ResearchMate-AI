@@ -1,0 +1,13 @@
+# Streamlit theme: light academic look with a blue accent.
+# (This file is safe to commit - it holds no secrets.)
+[theme]
+base = "light"
+primaryColor = "#1F5FBF"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F6FC"
+textColor = "#1B2333"
+font = "sans serif"
+
+[server]
+# Max upload size in MB. The app itself also enforces 15 MB.
+maxUploadSize = 15

@@ -1,0 +1,4 @@
+# Never change line endings inside binary files (would corrupt PDFs/images).
+*.pdf binary
+*.png binary
+*.jpg binary

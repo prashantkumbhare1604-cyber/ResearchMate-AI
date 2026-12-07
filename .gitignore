@@ -1,0 +1,21 @@
+# --- Secrets: NEVER commit these ---
+.env
+.streamlit/secrets.toml
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Local test files (re-create with: python tests/make_test_files.py) ---
+sample_papers/
+tests/data/
+*.log
